@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首爾 9 天 8 夜冬季自由行 ❄️</title>
+    <style>
+        :root {
+            --primary: #2B5B84;
+            --accent: #E07A5F;
+            --bg: #F4F7F9;
+            --card-bg: #FFFFFF;
+            --text: #2D3748;
+            --subtext: #718096;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 40px; }
+        .hero {
+            background: linear-gradient(135deg, #1E3A5F 0%, #3B7A9E 100%);
+            color: white;
+            padding: 32px 20px;
+            text-align: center;
+            border-bottom-left-radius: 24px;
+            border-bottom-right-radius: 24px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .hero h1 { font-size: 1.8rem; margin-bottom: 8px; letter-spacing: 1px; }
+        .hero .meta { font-size: 0.9rem; opacity: 0.9; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+        .badge { background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 20px; }
+        .container { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+        .section-title { font-size: 1.2rem; font-weight: 700; margin: 24px 0 12px; color: var(--primary); display: flex; align-items: center; gap: 8px; }
+        .card { background: var(--card-bg); border-radius: 16px; padding: 18px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+        .hotel-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+        @media (min-width: 600px) { .hotel-grid { grid-template-columns: 1fr 1fr; } }
+        .hotel-date { font-size: 0.85rem; color: var(--accent); font-weight: 700; }
+        .hotel-name { font-size: 1.1rem; font-weight: 700; margin: 4px 0; }
+        .hotel-desc { font-size: 0.9rem; color: var(--subtext); margin-bottom: 12px; }
+        .btn-map {
+            display: inline-block;
+            background: #EDF2F7;
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 8px;
+            margin-right: 6px;
+            transition: 0.2s;
+        }
+        .btn-map:hover { background: var(--primary); color: white; }
+
+        /* 純 CSS 分頁切換系統（免 JS，100% 穩定） */
+        .tabs-wrapper input[type="radio"] { display: none; }
+        .day-tabs {
+            display: flex;
+            overflow-x: auto;
+            gap: 8px;
+            padding: 8px 0 14px;
+            scrollbar-width: none;
+        }
+        .day-tabs::-webkit-scrollbar { display: none; }
+        .tab-btn {
+            background: white;
+            border: 1px solid #E2E8F0;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--subtext);
+            cursor: pointer;
+            white-space: nowrap;
+            transition: 0.2s;
+            user-select: none;
+        }
+        .day-content { display: none; }
+
+        #tab1:checked ~ .day-tabs label[for="tab1"],
+        #tab2:checked ~ .day-tabs label[for="tab2"],
+        #tab3:checked ~ .day-tabs label[for="tab3"],
+        #tab4:checked ~ .day-tabs label[for="tab4"],
+        #tab5:checked ~ .day-tabs label[for="tab5"],
+        #tab6:checked ~ .day-tabs label[for="tab6"],
+        #tab7:checked ~ .day-tabs label[for="tab7"],
+        #tab8:checked ~ .day-tabs label[for="tab8"],
+        #tab9:checked ~ .day-tabs label[for="tab9"] {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        #tab1:checked ~ #day1,
+        #tab2:checked ~ #day2,
+        #tab3:checked ~ #day3,
+        #tab4:checked ~ #day4,
+        #tab5:checked ~ #day5,
+        #tab6:checked ~ #day6,
+        #tab7:checked ~ #day7,
+        #tab8:checked ~ #day8,
+        #tab9:checked ~ #day9 {
+            display: block;
+            animation: fadeIn 0.3s;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+        .timeline-item { border-left: 3px solid var(--primary); padding-left: 16px; margin-bottom: 18px; position: relative; }
+        .timeline-item::before {
+            content: ""; width: 10px; height: 10px; background: var(--accent);
+            border-radius: 50%; position: absolute; left: -6.5px; top: 6px;
+        }
+        .time-tag { font-size: 0.85rem; font-weight: 700; color: var(--accent); }
+        .spot-title { font-size: 1.05rem; font-weight: 700; margin: 2px 0 6px; }
+        .spot-desc { font-size: 0.92rem; color: #4A5568; }
+        .alert-box { background: #FFF5F5; border-left: 4px solid #E53E3E; padding: 14px; border-radius: 8px; margin-bottom: 12px; font-size: 0.9rem; }
+        .alert-title { font-weight: 700; color: #C53030; margin-bottom: 4px; }
+        ul.tips { padding-left: 20px; font-size: 0.92rem; color: #4A5568; }
+        ul.tips li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>🇰🇷 首爾 9 天 8 夜冬季之旅</h1>
+    <div class="meta">
+        <span class="badge">📅 2027/2/3 (三) – 2/11 (四)</span>
+        <span class="badge">✈️ 華航 CI162 / CI163</span>
+        <span class="badge">🌡️ -8°C ~ 3°C 嚴冬防寒</span>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section-title">🏨 住宿資訊</div>
+    <div class="hotel-grid">
+        <div class="card">
+            <div class="hotel-date">2/3 – 2/7（4 晚）｜江南區</div>
+            <div class="hotel-name">voco Seoul Gangnam</div>
+            <div class="hotel-desc">位於江南區，地鐵可便利轉乘至市區各處。</div>
+            <a href="https://naver.com" target="_blank" class="btn-map">📍 Naver Map</a>
+            <a href="https://google.com" target="_blank" class="btn-map">🗺️ Google Maps</a>
+        </div>
+        <div class="card">
+            <div class="hotel-date">2/7 – 2/11（4 晚）｜明洞區</div>
+            <div class="hotel-name">Sollago Myeongdong</div>
+            <div class="hotel-desc">位於明洞商圈，步行可達購物街、美食與南山。</div>
+            <a href="https://naver.com" target="_blank" class="btn-map">📍 Naver Map</a>
+            <a href="https://google.com" target="_blank" class="btn-map">🗺️ Google Maps</a>
+        </div>
+    </div>
+
+    <div class="section-title">🗓️ 每日行程表（點擊切換日期）</div>
+    <div class="tabs-wrapper">
+        <input type="radio" name="days" id="tab1">
+        <input type="radio" name="days" id="tab2">
+        <input type="radio" name="days" id="tab3">
+        <input type="radio" name="days" id="tab4">
+        <input type="radio" name="days" id="tab5">
+        <input type="radio" name="days" id="tab6" checked>
+        <input type="radio" name="days" id="tab7">
+        <input type="radio" name="days" id="tab8">
+        <input type="radio" name="days" id="tab9">
+
+        <div class="day-tabs">
+            <label for="tab1" class="tab-btn">2/3 (三) D1</label>
+            <label for="tab2" class="tab-btn">2/4 (四) D2</label>
+            <label for="tab3" class="tab-btn">2/5 (五) D3</label>
+            <label for="tab4" class="tab-btn">2/6 (六) 春節</label>
+            <label for="tab5" class="tab-btn">2/7 (日) 換飯店</label>
+            <label for="tab6" class="tab-btn">2/8 (一) 抱川冰壁</label>
+            <label for="tab7" class="tab-btn">2/9 (二) D7</label>
+            <label for="tab8" class="tab-btn">2/10 (三) D8</label>
+            <label for="tab9" class="tab-btn">2/11 (四) 回程</label>
+        </div>
+
+        <div id="day1" class="day-content card">
+            <div class="timeline-item"><div class="time-tag">去程航班</div><div class="spot-title">搭乘華航 CI162 抵達首爾</div><div class="spot-desc">前往江南區 <b>voco Seoul Gangnam</b> 辦理入住，晚上可於新沙洞林蔭道或江南站周邊用餐。</div></div>
+        </div>
+        <div id="day2" class="day-content card"><div class="spot-desc">📝 <b>2/4（四）江南區周邊行程待補</b>（建議：聖水洞咖啡街、首爾林、漢江公園或 COEX 星空圖書館）。</div></div>
+        <div id="day3" class="day-content card"><div class="spot-desc">📝 <b>2/5（五）春節連假首日待補</b>（建議安排百貨公司如現代百貨 The Hyundai Seoul 或樂天世界塔，春節期間照常營業機率高）。</div></div>
+        <div id="day4" class="day-content card"><div class="spot-desc">🧧 <b>2/6（六）韓國春節（설날）當日待補</b>（許多傳統市場與街邊小店公休，建議安排景福宮、北村韓屋村感受年節氣氛，或大型購物中心）。</div></div>
+        <div id="day5" class="day-content card">
+            <div class="timeline-item"><div class="time-tag">移動日</div><div class="spot-title">江南 ➔ 明洞換飯店</div><div class="spot-desc">退房後前往 <b>Sollago Myeongdong</b> 寄放行李，下午可逛明洞商圈、換錢、上南山首爾塔看夜景。</div></div>
+        </div>
+
+        <div id="day6" class="day-content card">
+            <div class="alert-box" style="background:#EBF8FF; border-color:#3182CE; color:#2C5282;">
+                🚌 <b>交通提示：</b>從 Sollago 飯店出發至明洞或東大門集合點，可至<b>忠武路站搭地鐵 4 號線</b>（往 Danggogae 或 Sadang 方向）即可抵達。確切集合點以旅行團訂單為準。
+            </div>
+            <div class="timeline-item">
+                <div class="time-tag">早上</div>
+                <div class="spot-title">集合出發（明洞 / 東大門 / 弘大）</div>
+                <div class="spot-desc">跟團出發，請務必提前抵達訂單指定集合點。今日氣溫極低，請穿<b>防滑雪靴</b>並隨身攜帶暖暖包。</div>
+            </div>
+            <div class="timeline-item">
+                <div class="time-tag">白天</div>
+                <div class="spot-title">抱川一日遊：壯觀冰壁</div>
+                <div class="spot-desc">欣賞冬季限定的巨大天然冰壁奇景（實際停留景點與時間依旅行團行程為準）。</div>
+                <div style="margin-top:8px;">
+                    <a href="https://naver.com" target="_blank" class="btn-map">📍 Naver Map 搜尋</a>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="time-tag">傍晚</div>
+                <div class="spot-title">返回首爾市區</div>
