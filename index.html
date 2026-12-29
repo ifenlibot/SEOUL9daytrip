@@ -20,7 +20,7 @@ body{background:var(--bg);color:var(--t);line-height:1.6;padding-bottom:40px}
 .hd{font-size:.82rem;color:var(--a);font-weight:700}
 .hn{font-size:1.05rem;font-weight:700;margin:2px 0}
 .desc{font-size:.9rem;color:var(--s)}
-.btn{display:inline-block;background:#EDF2F7;color:var(--p);text-decoration:none;font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:8px;margin:8px 6px 0 0}
+.btn{display:inline-block;background:#EDF2F7;color:var(--p);text-decoration:none;font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:8px;margin:8px 6px 0 0;border:none;cursor:pointer}
 .btn:hover{background:var(--p);color:#fff}
 .tw input{display:none}
 .tabs{display:flex;overflow-x:auto;gap:8px;padding:6px 0 12px}
@@ -39,6 +39,7 @@ body{background:var(--bg);color:var(--t);line-height:1.6;padding-bottom:40px}
 .tr li,ul.tips li{margin-bottom:6px}
 .al{background:#FFF5F5;border-left:4px solid #E53E3E;padding:10px 12px;border-radius:8px;margin-bottom:12px;font-size:.88rem}
 .alt{font-weight:700;color:#C53030;margin-bottom:2px}
+.kr-box{background:#F0F4F8;border-left:3px solid var(--p);padding:10px 12px;border-radius:8px;margin-top:8px;font-size:.85rem;color:#1A202C}
 </style>
 </head>
 <body>
@@ -62,7 +63,7 @@ body{background:var(--bg);color:var(--t);line-height:1.6;padding-bottom:40px}
 <div id="d1" class="dc card">
 <div class="dh">Day 1｜2/3（三）抵達首爾、入住江南、外賣點餐</div>
 <div class="tl"><div class="tt">去程航班</div><div class="sp">搭乘華航 CI162 抵達仁川機場</div><div class="desc">前往江南區 voco Seoul Gangnam 辦理入住，晚上直接在飯店叫外送休息。</div><a href="#" data-n="voco Seoul Gangnam" class="btn">📍 Naver Map</a><a href="#" data-g="voco Seoul Gangnam" class="btn">🗺️ Google Maps</a></div>
-<div class="tl"><div class="tt">晚上 / 宵夜</div><div class="sp">飯店外賣點餐（炸雞 / 辣炒年糕 / 炸醬麵）</div><div class="desc"><b>收件韓文地址：</b>서울특별시 강남구 도산대로 144（voco Seoul Gangnam / 144 Dosan-daero, Gangnam-gu, Seoul）。可優先用免韓國門號的 <b>Shuttle Delivery</b>（Email 註冊、支援海外卡與 PayPal）或 <b>熊貓外賣 HungryPanda</b>（繁簡中文介面）；也可用 <b>Baemin（배달의민족）</b>訪客模式搭海外信用卡或 Apple Pay / Google Pay。下單前先問櫃檯外送取餐處，結帳記得確認餐具選項。</div><a href="#" data-u="www.shuttledelivery.co.kr/en" class="btn">🛵 Shuttle Delivery</a></div>
+<div class="tl"><div class="tt">晚上 / 宵夜</div><div class="sp">飯店外賣點餐（炸雞 / 辣炒年糕 / 炸醬麵）</div><div class="desc"><b>收件韓文地址：</b>서울특별시 강남구 도산대로 144（voco Seoul Gangnam / 144 Dosan-daero, Gangnam-gu, Seoul）。可優先用免韓國門號的 <b>Shuttle Delivery</b>（Email 註冊、支援海外卡與 PayPal）或 <b>熊貓外賣 HungryPanda</b>（繁簡中文介面）；也可用 <b>Baemin（배달의민족）</b>訪客模式搭海外信用卡或 Apple Pay / Google Pay。下單前先問櫃檯外送取餐處，結帳記得確認餐具選項。</div><button type="button" class="btn" onclick="copyText('서울특별시 강남구 도산대로 144', this)">📋 一鍵複製韓文地址</button><a href="#" data-site="shuttle" class="btn">🛵 Shuttle Delivery</a></div>
 <div class="tr"><div class="trt">🚌 搭車指南（車種｜上車點 ➔ 下車點）</div><ul>
 <li><b>方案 A 機場巴士（免搬行李轉乘）：</b>6009 號機場巴士｜<b>上車：</b>仁川機場入境大廳外巴士月台（依航廈指標往江南方向） ➔ <b>下車：</b>新沙站（신사역）站牌，下車步行回 voco Seoul Gangnam。</li>
 <li><b>方案 B 地鐵：</b>機場鐵路（AREX）普通列車轉地鐵 3 號線｜<b>上車：</b>仁川機場站 ➔ 首爾站（轉 4 號線）➔ 忠武路站（轉 3 號線往 Ogeum 方向） ➔ <b>下車：</b>新沙站。</li>
@@ -90,11 +91,13 @@ body{background:var(--bg);color:var(--t);line-height:1.6;padding-bottom:40px}
 <div class="sp" style="margin-top:10px">② UH CELL Clinic Gangnam（유에이치셀의원 강남점）</div><div class="desc">2F &amp; 3F, WD Building, 13 Teheran-ro 8-gil, Gangnam District, Seoul（2 樓報到、3 樓診間，江南站 1 號出口步行可達；做完當天避免泡溫泉與大量日曬）</div><a href="#" data-n="유에이치셀의원 강남" class="btn">📍 Naver Map</a><a href="#" data-g="UH CELL Clinic Gangnam 13 Teheran-ro 8-gil" class="btn">🗺️ Google Maps</a>
 </div>
 <div class="tl"><div class="tt">上午 10:00–12:00（男士分流｜室內模擬高爾夫）</div>
-<div class="sp">골프존파크 NX 역삼 위너스크린</div><div class="desc">15 Yeoksam-ro 8-gil, Gangnam District, Seoul（電話 +82 2-555-5560，營業 09:00–02:00，江南站步行圈內）。參考費率約 27,000–28,000 韓元／人（含免費飲料、可租球桿／手套／球鞋、有左打席；距離單位為公尺 m）。<b>除夕代訂備註：</b>入住 voco 後請櫃檯致電確認 2/5 除夕上午是否營業、費率與預留 1 間包廂，並備註「外國旅客，需要<b>請店員協助訪客開局</b>（Guest 登入、設定左／右打與選球場）」。</div><a href="#" data-n="골프존파크 NX 역삼 위너스크린" class="btn">📍 Naver Map</a><a href="#" data-g="골프존파크 NX 역삼 위너스크린" class="btn">🗺️ Google Maps</a>
+<div class="sp">골프존파크 NX 역삼 위너스크린</div><div class="desc">15 Yeoksam-ro 8-gil, Gangnam District, Seoul（電話 +82 2-555-5560，營業 09:00–02:00，江南站步行圈內）。參考費率約 27,000–28,000 韓元／人（含免費飲料、可租球桿／手套／球鞋、有左打席；距離單位為公尺 m）。</div>
+<div class="kr-box" id="golf-kr"><b>🗣️ 給 voco 櫃檯代訂韓文小抄：</b><br>안녕하세요. 투숙객인데 2월 5일(금) 오전 10시에 '골프존파크 NX 역삼 위너스크린'(02-555-5560) 예약 좀 부탁드려도 될까요? 설 연휴 전날이라 오전 10시 영업 여부와 1인 18홀 요금을 확인해 주시고, 1룸 예약 부탁드립니다. 외국인 손님이라 방문 시 직원분이 게스트 로그인과 코스 설정을 도와주시면 감사하겠습니다.</div>
+<button type="button" class="btn" onclick="copyText(document.getElementById('golf-kr').innerText.replace('🗣️ 給 voco 櫃檯代訂韓文小抄：\n',''), this)">📋 一鍵複製韓文小抄</button><a href="#" data-n="골프존파크 NX 역삼 위너스크린" class="btn">📍 Naver Map</a><a href="#" data-g="골프존파크 NX 역삼 위너스크린" class="btn">🗺️ Google Maps</a>
 </div>
 <div class="tl"><div class="tt">中午</div><div class="sp">江南站會合吃簡單午餐</div></div>
 <div class="tl"><div class="tt">下午</div><div class="sp">好市多 Costco（良才店）</div><div class="desc">159 Yangjae-daero, Seocho District, Seoul</div><a href="#" data-n="코스트코 양재점" class="btn">📍 Naver Map</a><a href="#" data-g="Costco Wholesale Yangjae Seoul" class="btn">🗺️ Google Maps</a></div>
-<div class="tl"><div class="tt">晚上（務必提前訂位）</div><div class="sp">WOO Tender 韓牛晚餐（우텐더）</div><div class="desc">25-10 Apgujeong-ro 42-gil, Gangnam-gu, Seoul（晚餐 17:00–22:30，專人桌邊炭烤 1++ 韓牛；可透過 CatchTable 或 AutoReserve 提前 1 個月訂位）</div><a href="#" data-n="우텐더 압구정" class="btn">📍 Naver Map</a><a href="#" data-g="WOO Tender 25-10 Apgujeong-ro 42-gil Seoul" class="btn">🗺️ Google Maps</a><a href="#" data-u="www.catchtable.net/shop/wootender" class="btn">📅 CatchTable 訂位</a></div>
+<div class="tl"><div class="tt">晚上（務必提前訂位）</div><div class="sp">WOO Tender 韓牛晚餐（우텐더）</div><div class="desc">25-10 Apgujeong-ro 42-gil, Gangnam-gu, Seoul（晚餐 17:00–22:30，專人桌邊炭烤 1++ 韓牛；可透過 CatchTable 或 AutoReserve 提前 1 個月訂位）</div><a href="#" data-n="우텐더 압구정" class="btn">📍 Naver Map</a><a href="#" data-g="WOO Tender 25-10 Apgujeong-ro 42-gil Seoul" class="btn">🗺️ Google Maps</a><a href="#" data-site="catchtable" class="btn">📅 CatchTable 訂位</a></div>
 <div class="tr"><div class="trt">🚇 搭車指南（車種｜上車點 ➔ 下車點）</div><ul>
 <li><b>去醫美診所 &amp; 室內高爾夫：</b>新盆唐線（往 Gwanggyo 方向）｜<b>上車：</b>新沙站 ➔ <b>下車：</b>江南站（REPIC 走 4 號出口、UH CELL 走 1 號出口；골프존파크 NX 역삼 위너스크린 位於江南站步行圈內）。</li>
 <li><b>去好市多（良才店）：</b>新盆唐線（往 Gwanggyo 方向）｜<b>上車：</b>江南站（或新沙站，共約 4 站） ➔ <b>下車：</b>良才站（出站步行或轉計程車，採買多建議直接叫 Kakao T）。</li>
@@ -104,14 +107,17 @@ body{background:var(--bg);color:var(--t);line-height:1.6;padding-bottom:40px}
 
 <div id="d4" class="dc card">
 <div class="dh">Day 4｜2/6（六）春節當天：南山、漢南洞、韓定食</div>
-<div class="al"><div class="alt">⚠️ 春節提醒</div>多數餐廳與漢南洞小店公休，韓定食務必提前訂位。</div>
+<div class="al"><div class="alt">⚠️ 春節提醒</div>2/6 為韓國春節正日（설날），多數餐廳與漢南洞小店公休，韓定食務必提前訂位並確認春節當天營業。</div>
 <div class="tl"><div class="tt">上午</div><div class="sp">南山公園、首爾塔</div><a href="#" data-n="남산서울타워" class="btn">📍 Naver Map</a><a href="#" data-g="N Seoul Tower" class="btn">🗺️ Google Maps</a></div>
 <div class="tl"><div class="tt">下午</div><div class="sp">梨泰院、漢南洞</div><a href="#" data-n="한남동" class="btn">📍 Naver Map</a><a href="#" data-g="Hannam-dong Seoul" class="btn">🗺️ Google Maps</a></div>
-<div class="tl"><div class="tt">晚上</div><div class="sp">韓定食晚餐（務必提前訂位）</div></div>
+<div class="tl"><div class="tt">晚上（韓定食推薦｜務必提前訂位）</div>
+<div class="sp">① Pilsang（필상｜梨泰院・漢南洞）</div><div class="desc">現代精緻韓定食套餐，就在梨泰院／漢南洞一帶，下午逛完可直接銜接晚餐（可透過 CatchTable 線上訂位）。</div><a href="#" data-n="필상 한남" class="btn">📍 Naver Map</a><a href="#" data-g="Pilsang Hannam Seoul" class="btn">🗺️ Google Maps</a><a href="#" data-site="catchtable_home" class="btn">📅 CatchTable 訂位</a>
+<div class="sp" style="margin-top:10px">② Korea House（한국의집｜忠武路傳統韓屋）</div><div class="desc">傳統宮廷韓定食與韓屋體驗，靠近南山與忠武路一帶（春節正日需先確認官方公告是否休館）。</div><a href="#" data-n="한국의집" class="btn">📍 Naver Map</a><a href="#" data-g="Korea House Chungmuro Seoul" class="btn">🗺️ Google Maps</a>
+</div>
 <div class="tr"><div class="trt">🚇 搭車指南（車種｜上車點 ➔ 下車點）</div><ul>
 <li><b>去南山首爾塔：</b>地鐵 3 號線轉南山循環巴士（01A / 01B）｜<b>上車：</b>新沙站 ➔ 忠武路站或東國大學入口站轉巴士 ➔ <b>下車：</b>N 首爾塔站（也可到明洞站 3 號出口步行搭纜車）。</li>
 <li><b>去梨泰院 / 漢南洞：</b>計程車（Kakao T）｜<b>上車：</b>南山纜車站或巴士站 ➔ <b>下車：</b>梨泰院或漢南洞商圈，約 10–15 分鐘。</li>
-<li><b>韓定食與回飯店：</b>計程車（Kakao T）｜春節當天市區公車減班，直接點對點叫車最穩。</li>
+<li><b>韓定食與回飯店：</b>計程車（Kakao T）｜春節當天市區公車減班，直接點對點叫車回 voco Seoul Gangnam 最穩（漢南洞過漢南大橋即達新沙，車程約 10 分鐘）。</li>
 </ul></div>
 </div>
 
@@ -141,7 +147,7 @@ body{background:var(--bg);color:var(--t);line-height:1.6;padding-bottom:40px}
 
 <div id="d7" class="dc card">
 <div class="dh">Day 7｜2/9（二）九穀冰壁探險 &amp; 伊利希安雙板滑雪一日遊</div>
-<div class="tl"><div class="tt">早上</div><div class="sp">首爾集合出發（英語 / 中文湊團導覽）</div><div class="desc">平日週二出團避開連假車潮，含往返接送。請穿防滑雪靴並準備手套、毛帽、防曬與護目鏡。</div><a href="#" data-u="klook.com" class="btn">🎫 Klook 行程頁</a></div>
+<div class="tl"><div class="tt">早上</div><div class="sp">首爾集合出發（英語 / 中文湊團導覽）</div><div class="desc">平日週二出團避開連假車潮，含往返接送。請穿防滑雪靴並準備手套、毛帽、防曬與護目鏡。</div><a href="#" data-site="klook" class="btn">🎫 Klook 行程頁</a></div>
 <div class="tl"><div class="tt">上午</div><div class="sp">九曲瀑布冰壁探險（구곡폭포）</div><div class="desc">沿冰封山谷小徑步行欣賞春川九曲瀑布冰牆與雪景。</div><a href="#" data-n="구곡폭포" class="btn">📍 Naver Map</a><a href="#" data-g="Gugok Falls Chuncheon" class="btn">🗺️ Google Maps</a></div>
 <div class="tl"><div class="tt">下午</div><div class="sp">伊利希安江村滑雪場（雙板滑雪 / 冰雪體驗）</div><div class="desc">雙板滑雪、雪橇或搭乘觀光纜車欣賞雪景。</div><a href="#" data-n="엘리시안 강촌" class="btn">📍 Naver Map</a><a href="#" data-g="Elysian Gangchon Ski Resort" class="btn">🗺️ Google Maps</a></div>
 <div class="tr"><div class="trt">🚌 搭車指南（車種｜上車點 ➔ 下車點）</div><ul>
@@ -175,10 +181,23 @@ body{background:var(--bg);color:var(--t);line-height:1.6;padding-bottom:40px}
 <div class="card"><div class="al"><div class="alt">🧧 2027 韓國春節連假提醒（2/5 – 2/8）</div>2027 年首爾春節（설날）在 <b>2/6（六）</b>，連假約 2/5–2/8，許多小店、傳統市場與部分餐廳會休息，班次也可能調整，出發前請用 Naver Map 再確認。</div><ul class="tips"><li><b>導航與叫車：</b>韓國請用 <b>Naver Map</b> 或 <b>Kakao Map</b> 查路線；計程車建議先下載註冊 <b>Kakao T</b>。</li><li><b>冬季保暖清單：</b>發熱衣、防風羽絨外套、手套、毛帽、防滑雪靴、暖暖包、護唇膏與保濕乳液。</li></ul></div>
 </div>
 <script>
+function copyText(txt, btn){
+  navigator.clipboard.writeText(txt).then(function(){
+    var old = btn.innerText;
+    btn.innerText = '✅ 已複製！';
+    setTimeout(function(){ btn.innerText = old; }, 1800);
+  });
+}
 (function(){
   var p = 'https' + '://';
   var nb = p + ['map','naver','com'].join('.') + '/p/search/';
   var gb = p + ['www','google','com'].join('.') + '/maps/search/?api=1&query=';
+  var sites = {
+    shuttle: p + ['www','shuttledelivery','co','kr'].join('.') + '/en',
+    catchtable: p + ['www','catchtable','net'].join('.') + '/shop/wootender',
+    catchtable_home: p + ['www','catchtable','net'].join('.'),
+    klook: p + ['www','klook','com'].join('.') + '/zh-TW/activity/171987-gugok-waterfall-ice-wall-elysian-ski-resort-winter-day-tour/?spm=Home.SearchSuggest_LIST&clickId=2227c7520b'
+  };
   document.querySelectorAll('a[data-n]').forEach(function(el){
     el.href = nb + encodeURIComponent(el.getAttribute('data-n'));
     el.target = '_blank';
@@ -187,9 +206,12 @@ body{background:var(--bg);color:var(--t);line-height:1.6;padding-bottom:40px}
     el.href = gb + encodeURIComponent(el.getAttribute('data-g'));
     el.target = '_blank';
   });
-  document.querySelectorAll('a[data-u]').forEach(function(el){
-    el.href = p + el.getAttribute('data-u');
-    el.target = '_blank';
+  document.querySelectorAll('a[data-site]').forEach(function(el){
+    var key = el.getAttribute('data-site');
+    if(sites[key]){
+      el.href = sites[key];
+      el.target = '_blank';
+    }
   });
 })();
 </script>
